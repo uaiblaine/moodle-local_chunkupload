@@ -49,7 +49,7 @@ class chunkupload_form_element extends \HTML_QuickForm_input implements \templat
     }
 
     /** @var string html for help button, if empty then no help will icon will be dispalyed. */
-    public $_helpbutton = '';
+    public $_helpbutton = ''; // phpcs:ignore PSR2.Classes.PropertyDeclaration.Underscore -- The name core's form elements use.
 
     // PHP doesn't support 'key' => $value1 | $value2 in class definition
     // We cannot do $options = array('return_types'=> FILE_INTERNAL | FILE_REFERENCE);.
